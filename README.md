@@ -33,16 +33,16 @@ Signup body:
 ```json
 {
   "name": "Apple",
-  "username": "apple",
-  "email": "apple@example.com",
-  "password": "apple123"
+  "username": "username",
+  "email": "example@example.com",
+  "password": "password"
 }
 ```
 
 Login body (identifier can be the username or the email):
 
 ```json
-{ "identifier": "apple", "password": "apple123" }
+{ "identifier": "username", "password": "password" }
 ```
 
 Protected endpoints need this header:
